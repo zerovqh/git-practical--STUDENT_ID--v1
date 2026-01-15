@@ -15,3 +15,4 @@ Initial Repository Content:
 - README.md
 - Core application files
 - Configuration files
+- Feature-related files
